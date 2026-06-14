@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Sprite Animation"
+  short_description: "Turn a frame grid image into a spritesheet and JSON"
+  default_prompt: "Use $build-sprite-animation to convert this multi-frame image into a transparent spritesheet, matching JSON, and contact sheet."
